@@ -1,0 +1,6 @@
+Retrieval Augmented Generation (RAG) enhances LLM responses by retrieving relevant context from a knowledge base.
+The pipeline has two phases: indexing and retrieval.
+During indexing, documents are chunked, embedded using an embedding model, and stored in a vector database.
+During retrieval, the user query is embedded and compared to stored vectors using cosine similarity.
+Top-k most similar chunks are retrieved and passed to the LLM as context.
+RAG reduces hallucinations by grounding LLM responses in retrieved facts.

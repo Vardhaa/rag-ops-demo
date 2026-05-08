@@ -1,0 +1,6 @@
+MLOps is the practice of combining Machine Learning with DevOps principles.
+It focuses on automating and monitoring ML models in production.
+Key components include CI/CD pipelines, model versioning, data lineage, and drift monitoring.
+Model drift occurs when a model's performance degrades due to changes in input data distribution.
+Tools like MLflow track model versions, parameters, and metrics across experiments.
+Continuous training pipelines retrain models automatically when drift is detected.

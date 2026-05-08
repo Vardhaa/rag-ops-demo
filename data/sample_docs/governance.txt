@@ -1,0 +1,6 @@
+AI governance ensures ML systems are transparent, auditable, and compliant with regulations.
+GDPR requires organizations to log all automated decisions and provide explainability.
+Audit trails must capture: input data, model version, prompt, retrieved context, and output.
+Data lineage tracks the journey of data from ingestion through transformation to inference.
+Access controls ensure only authorized users can query or modify ML systems.
+Responsible AI practices include fairness checks, bias detection, and human oversight.
